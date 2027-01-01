@@ -1,6 +1,4 @@
-
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B0F14,50:26352B,100:B8F36B&text=CodeArena&fontColor=F3F5F0&fontSize=65&fontAlignY=38&desc=Code.%20Compete.%20Grow.&descAlignY=60&descSize=20" width="100%" />
 
@@ -392,9 +390,9 @@ Collaborator
 
 <br/>
 
-Developer
+**Farhana**
 
-Collaborator
+Developer
 
 <a href="https://github.com/FarhanaTaj20">GitHub Profile</a>
 
@@ -432,4 +430,3 @@ Every contribution helps CodeArena grow!
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8F36B,100:0B0F14&height=120&section=footer" width="100%" />
 
 </div>
-
