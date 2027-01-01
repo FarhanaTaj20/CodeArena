@@ -379,7 +379,7 @@ CodeArena includes security-focused functionality:
 
 **Himanth**
 
-Developer
+Collaborator
 
 <a href="https://github.com/himanthn65-svg">GitHub Profile</a>
 
@@ -392,7 +392,7 @@ Developer
 
 <br/>
 
-**FarhanaTaj20**
+Developer
 
 Collaborator
 
