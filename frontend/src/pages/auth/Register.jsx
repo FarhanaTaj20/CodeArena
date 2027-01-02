@@ -16,7 +16,6 @@ import {
 } from 'lucide-react'
 
 import { useAuth } from '../../context/AuthContext'
-import api from '../../services/api'
 
 export default function Register() {
   const navigate = useNavigate()
@@ -98,12 +97,6 @@ export default function Register() {
     } finally {
       setLoading(false)
     }
-  }
-
-  const handleGoogleRegister = () => {
-    if (loading) return
-
-    window.location.assign(`${api.defaults.baseURL}/auth/google`)
   }
 
   const clearMessages = () => {
@@ -462,25 +455,6 @@ export default function Register() {
                 )}
               </button>
             </form>
-
-            {/* GOOGLE REGISTRATION */}
-
-            <div className="ca-register-divider">
-              <span />
-              OR CONTINUE WITH
-              <span />
-            </div>
-
-            <button
-              type="button"
-              className="ca-register-google"
-              onClick={handleGoogleRegister}
-              disabled={loading}
-            >
-              <span className="ca-register-google-mark">G</span>
-              <span>Continue with Google</span>
-              <ArrowRight size={17} />
-            </button>
 
             {/* LOGIN LINK */}
 
@@ -1000,70 +974,6 @@ export default function Register() {
           to { transform: rotate(360deg); }
         }
 
-        /* GOOGLE */
-
-        .ca-register-divider {
-          display: flex;
-          align-items: center;
-          gap: 12px;
-          margin: 12px 0 9px;
-          color: #AAB3B0;
-          font-size: 10px;
-          white-space: nowrap;
-        }
-
-        .ca-register-divider span {
-          flex: 1;
-          height: 1px;
-          background: rgba(255,255,255,.1);
-        }
-
-        .ca-register-google {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          gap: 12px;
-          width: 100%;
-          min-height: 41px;
-          padding: 0 16px;
-          border: 1px solid rgba(184,243,107,.4);
-          border-radius: 28px;
-          color: #10170C;
-          background: linear-gradient(105deg,#B8F36B,#A4E957);
-          font-size: 13px;
-          font-weight: 750;
-          cursor: pointer;
-          transition: transform .2s ease, box-shadow .2s ease;
-        }
-
-        .ca-register-google:hover:not(:disabled) {
-          transform: translateY(-1px);
-          box-shadow: 0 7px 20px rgba(184,243,107,.16);
-        }
-
-        .ca-register-google:disabled {
-          opacity: .65;
-          cursor: not-allowed;
-        }
-
-        .ca-register-google-mark {
-          display: grid;
-          place-items: center;
-          width: 23px;
-          height: 23px;
-          flex-shrink: 0;
-          border-radius: 50%;
-          color: #4285F4;
-          background: #FFFFFF;
-          font-family: Arial, sans-serif;
-          font-size: 17px;
-          font-weight: 800;
-        }
-
-        .ca-register-google > span:nth-child(2) {
-          flex: 1;
-        }
-
         /* FOOTER */
 
         .ca-register-login-prompt {
@@ -1162,14 +1072,6 @@ export default function Register() {
 
           .ca-register-submit {
             min-height: 38px;
-          }
-
-          .ca-register-divider {
-            margin: 8px 0 6px;
-          }
-
-          .ca-register-google {
-            min-height: 37px;
           }
 
           .ca-register-login-prompt {
@@ -1278,10 +1180,6 @@ export default function Register() {
             min-height: 45px;
           }
 
-          .ca-register-google {
-            min-height: 43px;
-          }
-
           .ca-register-footer {
             max-width: 480px;
           }
@@ -1294,10 +1192,6 @@ export default function Register() {
 
           .ca-register-visual-content h1 {
             font-size: 43px;
-          }
-
-          .ca-register-google {
-            font-size: 12px;
           }
 
           .ca-register-terms-text {
